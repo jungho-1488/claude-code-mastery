@@ -1,0 +1,12 @@
+{
+    "language": "korean",
+    "permissions": {
+      "allow": [
+        "Bash"
+      ],
+      "deny": [],
+      "ask": []
+    },
+    "outputStyle": "Explanatory"
+  }
+  
