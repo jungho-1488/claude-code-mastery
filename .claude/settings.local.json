@@ -1,0 +1,8 @@
+{
+  "language": "korean",
+  "permissions": {
+    "allow": [
+      "Bash"
+    ]
+  }
+}
